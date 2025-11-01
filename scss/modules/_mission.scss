@@ -1,0 +1,61 @@
+.mission-section {
+    background-color: #4f4f4f;
+}
+
+.mission {
+    padding: 100px 0px;
+}
+
+.mission-list {
+    @include flex($align: center, $justify: space-between, $gap: 30px);
+    text-align: center;
+}
+
+.mission-list__items {
+    width: 380px;
+    @include flex($align: center, $justify: space-between, $gap: 15px);
+    flex-direction: column;
+}
+
+.mission-list__items--title {
+    @include text-style(
+        $w-t: 900,
+        $size: 20px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-white
+    );
+}
+
+.mission-list__items--text {
+    @include text-style(
+        $w-t: 400,
+        $size: 14px,
+        $leading: 100%,
+        $spacing: 0%,
+        $clr: $clr-light
+    );
+    text-align: start;
+}
+
+@media (max-width: 640px) {
+    .mission-section {
+        width: 100%;
+    }
+    .mission {
+        width: 100%;
+    }
+    .mission-list {
+        flex-direction: column;
+        gap: 50px;
+    }
+}
+
+@media (max-width: 320px) {
+    .mission {
+        padding: 50px 10px;
+    }
+    .mission-list__items {
+        width: 300px;
+    }
+}
